@@ -1,3 +1,4 @@
+// Guard: recipe text is checked against the 800-character gate.
 // Kitchen Perfumery: an original inspired-by Libre recipe for one bottle.
 // Competition: u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e
 // Standard library only; no network. Writes /output/entry.txt (1-800 chars).
